@@ -1,0 +1,7 @@
+google-meridian[schema]>=2.2
+arviz>=0.19
+pandas
+numpy
+matplotlib
+statsmodels
+pytest
