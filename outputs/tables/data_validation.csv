@@ -1,0 +1,10 @@
+check,passed
+no missing values,True
+all values finite,True
+no duplicate geo-week rows,True
+balanced panel (same weeks per geo),True
+regular 7-day spacing,True
+population > 0,True
+conversions >= 0,True
+media & spend >= 0,True
+spend>0 implies impressions>0,True
